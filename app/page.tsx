@@ -19,20 +19,22 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-[#253956] bg-blend-color-burn mix-blend-color-burn animate-fade-in" />
         <div className="flex flex-col gap-1 border-2 text-white border-white border-dashed justify-between relative z-10 p-4 h-full hover:cursor-default">
           <p>
-            <b>hi! i&apos;m iarla.</b> i&apos;m a software developer
-            and sound engineer. this is a little portfolio website i
-            built to show off some of my work and demonstrate my
-            skills!
+            <b>hi! my name is iarla.</b> i&apos;m a student of the msc in
+            applied cyber security at{" "}
+            <a className="underline" href="https://www.qub.ac.uk/">
+              QUB
+            </a>{" "}
+            in Belfast, computing graduate of <a href="https://atu.ie">ATU</a>{" "}
+            galway, and sound engineer. this is a little portfolio website i
+            built to show off some of my work and demonstrate my skills!
           </p>
           <p>
-            feel free to have a click around to find out what
-            i&apos;m up to, or head straight to my contact page (the
-            little envelope in the navbar!) if you want to get in
-            touch.
+            feel free to have a click around to find out what i&apos;m up to, or
+            head straight to my contact page (the little envelope in the
+            navbar!) if you want to get in touch.
           </p>
           <div>
-            just interested in seeing my cv? you can take a look{" "}
-            <CVSpan />
+            just interested in seeing my cv? you can take a look <CVSpan />
           </div>
         </div>
       </div>

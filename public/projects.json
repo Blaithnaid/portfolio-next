@@ -61,7 +61,7 @@
       "/projects/spat-3.webp",
       "/projects/spat-4.webp"
     ],
-    "description": "i built this in unity with the help of a framework called CardHouse. all the pixel art is custom made by me in aseprite. i'm super duper proud of all the work that went into this.",
+    "description": "i built this in unity with the help of a framework called CardHouse. all of the UI pixel art is custom made by me in aseprite. i'm very proud of all the work that went into this.",
     "tags": [
       "unity",
       "c#",
@@ -143,13 +143,13 @@
   },
   {
     "title": "Jasmine Jewellery",
-    "subheading": "site for small business of a friend",
+    "subheading": "site for small jewellery business",
     "images": [
       "/projects/jasmine-jewellery-1.webp",
       "/projects/jasmine-jewellery-2.webp",
       "/projects/jasmine-jewellery-3.webp"
     ],
-    "description": "this is an e-commerce site built as part of a college group project for a friend's jewellery business. it was built with plain html, css, and js. it's hosted on github pages.",
+    "description": "this is an e-commerce site built as part of a college group project for a jewellery business. it was built with plain html, css, and js. it's hosted on github pages.",
     "tags": [
       "html",
       "css",
