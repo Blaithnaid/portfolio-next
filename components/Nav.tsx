@@ -95,17 +95,15 @@ export default function Nav() {
               <div className="relative w-10 h-10">
                 {/* Solid icon */}
                 <item.solidIcon
-                  className={`absolute inset-0 transition-opacity duration-200 ${hoveredItem === item.name
-                      ? "opacity-0"
-                      : "opacity-100"
-                    }`}
+                  className={`absolute inset-0 transition-opacity duration-200 ${
+                    hoveredItem === item.name ? "opacity-0" : "opacity-100"
+                  }`}
                 />
                 {/* Outline icon */}
                 <item.outlineIcon
-                  className={`absolute inset-0 transition-opacity duration-200 ${hoveredItem === item.name
-                      ? "opacity-100"
-                      : "opacity-0"
-                    }`}
+                  className={`absolute inset-0 transition-opacity duration-200 ${
+                    hoveredItem === item.name ? "opacity-100" : "opacity-0"
+                  }`}
                   title={item.name}
                 />
               </div>
@@ -114,13 +112,7 @@ export default function Nav() {
         </div>
       </div>
       <div className="h-0 md:h-12 text-silver text-md cursor-default text-center hidden md:block">
-        site by me ~{" "}
-        <a
-          className="text-neonpurple hover:text-indigo-600 cursor-pointer underline"
-          href="https://github.com/Blaithnaid/portfolio-next"
-        >
-          view on github
-        </a>
+        ~ site by me ~
       </div>
     </div>
   );
